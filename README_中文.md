@@ -193,7 +193,8 @@ build.py              生成单文件 HTML 与模拟 JSON
 demo_data.json       完整演示数据格式样本
 test_server.py       31 项后端单元 / 本机 HTTP 合同测试
 test_frontend.py     54 项 Chromium 前端回归检查（使用模拟响应）
-LICENSE               原创代码 MIT 许可；不涵盖第三方标识 / 图片
+LICENSE               保留原有 MIT 许可声明
+LICENSE.coderscsy      coderscsy 原创贡献的 MITNC-1.0 许可；不涵盖第三方标识 / 图片
 ```
 
 修改 `app.js` / `ui.template.html` 后运行 `python build.py`。运行后端测试：
