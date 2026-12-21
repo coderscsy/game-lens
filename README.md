@@ -61,4 +61,14 @@ python test_usability.py
 
 收藏、主题、导入和采集记录保存在当前浏览器；切换浏览器或访问地址时不会自动迁移，建议导出 JSON 备份。价格以对应地区 Steam 结算页面为准。
 
-采用 [MIT License](LICENSE)。本项目非 Valve 官方产品；许可证不授予 Steam 商标、游戏名称或第三方封面作品的权利。
+coderscsy 拥有版权的原创贡献采用 [MITNC-1.0](LICENSE.coderscsy)，其他贡献保留其 [MIT License](LICENSE)，具体范围见下文。本项目非 Valve 官方产品；许可证不授予 Steam 商标、游戏名称或第三方封面作品的权利。
+
+## License scope / 许可证适用范围
+
+As distributed in this revision and later revisions, original copyrightable contributions owned by coderscsy are licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE.coderscsy). This statement applies only to rights held by coderscsy; it does not claim ownership of other contributors' work.
+
+Upstream code, third-party components, assets, and contributions owned by others retain their original licenses and notices. Any existing `LICENSE` file and third-party notices are preserved for that material. This change does not revoke permissions already granted for earlier releases.
+
+本版本及后续版本中，coderscsy 拥有版权的原创贡献采用 [MITNC-1.0](LICENSE.coderscsy)，包含 Anthropic 排除条款。上游代码、第三方组件、素材及其他贡献者的作品继续遵循其原始许可证；既有许可声明予以保留，先前版本已授予的权利不受影响。
+
+MITNC-1.0 is a custom source-available license, not the standard MIT license or an OSI-approved open-source license. Its SPDX identifier is `LicenseRef-MITNC-1.0`.
